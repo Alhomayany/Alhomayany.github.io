@@ -30,7 +30,7 @@
     ==========================================================================
   -->
   <title>Contact — Healthcare Data Analyst</title>
-  <link rel="stylesheet" href="../css/style.css?v=2" />
+  <link rel="stylesheet" href="../css/style.css?v=3" />
 </head>
 <body class="theme-healthcare">
 
@@ -69,69 +69,61 @@
         <!-- ============================================================
              CONTACT DETAILS
              ------------------------------------------------------------------
-             Each .contact-item is one row: icon + label + value.
+             Each contact method is its own CARD in the .contact-grid. Add a
+             card by copying an <li class="contact-card-item"> block.
+             The email card uses .contact-card-item--preferred so it stands out.
              TODO: fill in your real phone, LinkedIn, and location below.
              ============================================================ -->
-        <div class="contact-card">
-          <ul class="contact-list">
+        <ul class="contact-grid">
 
-            <!-- Email (preferred) -->
-            <li class="contact-item">
-              <span class="contact-icon" aria-hidden="true">✉️</span>
-              <div class="contact-body">
-                <div class="contact-label">Email <span class="contact-preferred">Preferred</span></div>
-                <div class="contact-value">
-                  <!-- TODO: verify this address is still the one you want -->
-                  <a href="mailto:a.m.alhomayany@gmail.com">a.m.alhomayany@gmail.com</a>
-                </div>
-              </div>
-            </li>
+          <!-- Email (preferred) — spans the full row -->
+          <li class="contact-card-item contact-card-item--preferred">
+            <span class="contact-icon" aria-hidden="true">✉️</span>
+            <span class="contact-label">Email <span class="contact-preferred">Preferred</span></span>
+            <!-- TODO: verify this address is still the one you want -->
+            <span class="contact-value">
+              <a href="mailto:a.m.alhomayany@gmail.com">a.m.alhomayany@gmail.com</a>
+            </span>
+          </li>
 
-            <!-- Phone -->
-            <li class="contact-item">
-              <span class="contact-icon" aria-hidden="true">📞</span>
-              <div class="contact-body">
-                <div class="contact-label">Phone</div>
-                <!-- TODO: replace "+1 555 000 0000" and the tel: number with
-                     your real phone number -->
-                <div class="contact-value">
-                  <a href="tel:+15550000000">+1 555 000 0000</a>
-                </div>
-              </div>
-            </li>
+          <!-- Phone -->
+          <li class="contact-card-item">
+            <span class="contact-icon" aria-hidden="true">📞</span>
+            <span class="contact-label">Phone</span>
+            <!-- TODO: replace "+1 555 000 0000" and the tel: number with
+                 your real phone number -->
+            <span class="contact-value">
+              <a href="tel:+15550000000">+1 555 000 0000</a>
+            </span>
+          </li>
 
-            <!-- LinkedIn -->
-            <li class="contact-item">
-              <span class="contact-icon" aria-hidden="true">💼</span>
-              <div class="contact-body">
-                <div class="contact-label">LinkedIn</div>
-                <!-- TODO: replace the href and text with your LinkedIn profile URL -->
-                <div class="contact-value">
-                  <a href="https://www.linkedin.com/in/your-handle"
-                     target="_blank" rel="noopener noreferrer">
-                    linkedin.com/in/your-handle
-                  </a>
-                </div>
-              </div>
-            </li>
+          <!-- LinkedIn -->
+          <li class="contact-card-item">
+            <span class="contact-icon" aria-hidden="true">💼</span>
+            <span class="contact-label">LinkedIn</span>
+            <!-- TODO: replace the href and text with your LinkedIn profile URL -->
+            <span class="contact-value">
+              <a href="https://www.linkedin.com/in/your-handle"
+                 target="_blank" rel="noopener noreferrer">
+                linkedin.com/in/your-handle
+              </a>
+            </span>
+          </li>
 
-            <!-- Location -->
-            <li class="contact-item">
-              <span class="contact-icon" aria-hidden="true">📍</span>
-              <div class="contact-body">
-                <div class="contact-label">Location</div>
-                <!-- TODO: replace with your city / country -->
-                <div class="contact-value">City, Country</div>
-              </div>
-            </li>
+          <!-- Location -->
+          <li class="contact-card-item">
+            <span class="contact-icon" aria-hidden="true">📍</span>
+            <span class="contact-label">Location</span>
+            <!-- TODO: replace with your city / country -->
+            <span class="contact-value">City, Country</span>
+          </li>
 
-          </ul>
+        </ul>
 
-          <!-- TODO: optional extra line, e.g. availability or response time -->
-          <p class="contact-note">
-            Open to healthcare data analytics roles &mdash; I usually reply within a day.
-          </p>
-        </div>
+        <!-- TODO: optional extra line, e.g. availability or response time -->
+        <p class="contact-note">
+          Open to healthcare data analytics roles &mdash; I usually reply within a day.
+        </p>
 
       </div>
     </section>
