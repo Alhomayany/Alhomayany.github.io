@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact — Logistics Analyst portfolio." />
+  <!-- Block search-engine indexing (privacy): matches robots.txt "Disallow: /".
+       Remove this line if you ever want this page to appear in search. -->
+  <meta name="robots" content="noindex, nofollow" />
+  <!--
+    ==========================================================================
+    CONTACT — /logistics/contact.html
+    --------------------------------------------------------------------------
+    A self-contained contact page for the Logistics portfolio. Reached via
+    the "Contact" link in the portfolio header.
+
+    FILES:
+      - Styles: /css/style.css
+
+    THEME: <body> uses class="theme-logistics" for the steel-blue accent.
+
+    NOTE ON PRIVACY: like the portfolio page, this page is intentionally
+           self-contained. It links back to the logistics portfolio ONLY.
+           Do not add links to the healthcare portfolio or to any landing page.
+
+    TODO FOR LATER AGENTS / YOU:
+      - Replace your name, email, phone, LinkedIn, and location below with
+        your real details (the logistics portfolio is still using placeholders).
+    ==========================================================================
+  -->
+  <title>Contact — Logistics Analyst</title>
+  <link rel="stylesheet" href="../css/style.css?v=2" />
+</head>
+<body class="theme-logistics">
+
+  <!-- ============================================================
+       SITE HEADER / NAVIGATION
+       Links back to the logistics portfolio only.
+       ============================================================ -->
+  <header class="site-header">
+    <div class="container">
+      <!-- Brand is a non-link <span>: no "Home"/"Back" route away from the page. -->
+      <span class="brand">
+        <!-- TODO: replace with your name (or short brand) -->
+        Your Name <span class="brand-accent">/ Logistics</span>
+      </span>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#projects">Projects</a>
+        <!-- Contact is the current page; it is not linked. -->
+        <span class="site-nav-current" aria-current="page">Contact</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <div class="container">
+        <div class="section-header" style="text-align: center;">
+          <span class="section-eyebrow">Contact</span>
+          <h1 class="section-title">Get in touch</h1>
+          <p class="section-subtitle" style="margin-left: auto; margin-right: auto;">
+            I'd be happy to discuss logistics and supply-chain data opportunities.
+            The fastest way to reach me is by email.
+          </p>
+        </div>
+
+        <!-- ============================================================
+             CONTACT DETAILS
+             ------------------------------------------------------------------
+             Each .contact-item is one row: icon + label + value.
+             TODO: fill in your real email, phone, LinkedIn, and location.
+             ============================================================ -->
+        <div class="contact-card">
+          <ul class="contact-list">
+
+            <!-- Email (preferred) -->
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">✉️</span>
+              <div class="contact-body">
+                <div class="contact-label">Email <span class="contact-preferred">Preferred</span></div>
+                <div class="contact-value">
+                  <!-- TODO: replace with your real email address -->
+                  <a href="mailto:you@example.com">you@example.com</a>
+                </div>
+              </div>
+            </li>
+
+            <!-- Phone -->
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <div class="contact-body">
+                <div class="contact-label">Phone</div>
+                <!-- TODO: replace "+1 555 000 0000" and the tel: number with
+                     your real phone number -->
+                <div class="contact-value">
+                  <a href="tel:+15550000000">+1 555 000 0000</a>
+                </div>
+              </div>
+            </li>
+
+            <!-- LinkedIn -->
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">💼</span>
+              <div class="contact-body">
+                <div class="contact-label">LinkedIn</div>
+                <!-- TODO: replace the href and text with your LinkedIn profile URL -->
+                <div class="contact-value">
+                  <a href="https://www.linkedin.com/in/your-handle"
+                     target="_blank" rel="noopener noreferrer">
+                    linkedin.com/in/your-handle
+                  </a>
+                </div>
+              </div>
+            </li>
+
+            <!-- Location -->
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📍</span>
+              <div class="contact-body">
+                <div class="contact-label">Location</div>
+                <!-- TODO: replace with your city / country -->
+                <div class="contact-value">City, Country</div>
+              </div>
+            </li>
+
+          </ul>
+
+          <!-- TODO: optional extra line, e.g. availability or response time -->
+          <p class="contact-note">
+            Open to logistics &amp; supply-chain analyst roles &mdash; I usually reply within a day.
+          </p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- TODO: replace with your name, year, and contact links -->
+      <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Inline script: keeps the footer year current automatically -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

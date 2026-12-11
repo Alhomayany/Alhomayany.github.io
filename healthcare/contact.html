@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Abdulrahman Alhomayany — Healthcare Data Analyst." />
+  <!-- Block search-engine indexing (privacy): matches robots.txt "Disallow: /".
+       Remove this line if you ever want this page to appear in search. -->
+  <meta name="robots" content="noindex, nofollow" />
+  <!--
+    ==========================================================================
+    CONTACT — /healthcare/contact.html
+    --------------------------------------------------------------------------
+    A self-contained contact page for the Healthcare portfolio. Reached via
+    the "Contact" link in the portfolio header.
+
+    FILES:
+      - Styles: /css/style.css
+
+    THEME: <body> uses class="theme-healthcare" for the teal accent.
+
+    NOTE ON PRIVACY: like the portfolio page, this page is intentionally
+           self-contained. It links back to the healthcare portfolio ONLY.
+           Do not add links to the logistics portfolio or to any landing page.
+
+    TODO FOR LATER AGENTS / YOU:
+      - Replace the placeholder PHONE, LINKEDIN, and LOCATION values below
+        with your real details.
+      - Email is already filled in (it's also used on the portfolio hero).
+    ==========================================================================
+  -->
+  <title>Contact — Healthcare Data Analyst</title>
+  <link rel="stylesheet" href="../css/style.css?v=2" />
+</head>
+<body class="theme-healthcare">
+
+  <!-- ============================================================
+       SITE HEADER / NAVIGATION
+       Links back to the healthcare portfolio only.
+       ============================================================ -->
+  <header class="site-header">
+    <div class="container">
+      <!-- Brand is a non-link <span>: no "Home"/"Back" route away from the page. -->
+      <span class="brand">
+        Abdulrahman Alhomayany <span class="brand-accent">/ Healthcare</span>
+      </span>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#projects">Projects</a>
+        <!-- Contact is the current page; it is not linked. -->
+        <span class="site-nav-current" aria-current="page">Contact</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <div class="container">
+        <div class="section-header" style="text-align: center;">
+          <span class="section-eyebrow">Contact</span>
+          <h1 class="section-title">Get in touch</h1>
+          <p class="section-subtitle" style="margin-left: auto; margin-right: auto;">
+            I'd be happy to discuss data opportunities. The fastest way to reach
+            me is by email.
+          </p>
+        </div>
+
+        <!-- ============================================================
+             CONTACT DETAILS
+             ------------------------------------------------------------------
+             Each .contact-item is one row: icon + label + value.
+             TODO: fill in your real phone, LinkedIn, and location below.
+             ============================================================ -->
+        <div class="contact-card">
+          <ul class="contact-list">
+
+            <!-- Email (preferred) -->
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">✉️</span>
+              <div class="contact-body">
+                <div class="contact-label">Email <span class="contact-preferred">Preferred</span></div>
+                <div class="contact-value">
+                  <!-- TODO: verify this address is still the one you want -->
+                  <a href="mailto:a.m.alhomayany@gmail.com">a.m.alhomayany@gmail.com</a>
+                </div>
+              </div>
+            </li>
+
+            <!-- Phone -->
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <div class="contact-body">
+                <div class="contact-label">Phone</div>
+                <!-- TODO: replace "+1 555 000 0000" and the tel: number with
+                     your real phone number -->
+                <div class="contact-value">
+                  <a href="tel:+15550000000">+1 555 000 0000</a>
+                </div>
+              </div>
+            </li>
+
+            <!-- LinkedIn -->
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">💼</span>
+              <div class="contact-body">
+                <div class="contact-label">LinkedIn</div>
+                <!-- TODO: replace the href and text with your LinkedIn profile URL -->
+                <div class="contact-value">
+                  <a href="https://www.linkedin.com/in/your-handle"
+                     target="_blank" rel="noopener noreferrer">
+                    linkedin.com/in/your-handle
+                  </a>
+                </div>
+              </div>
+            </li>
+
+            <!-- Location -->
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📍</span>
+              <div class="contact-body">
+                <div class="contact-label">Location</div>
+                <!-- TODO: replace with your city / country -->
+                <div class="contact-value">City, Country</div>
+              </div>
+            </li>
+
+          </ul>
+
+          <!-- TODO: optional extra line, e.g. availability or response time -->
+          <p class="contact-note">
+            Open to healthcare data analytics roles &mdash; I usually reply within a day.
+          </p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Abdulrahman Alhomayany. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Inline script: keeps the footer year current automatically -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
