@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!--
+    ==========================================================================
+    ROOT REDIRECT — /index.html
+    --------------------------------------------------------------------------
+    This file simply redirects visitors from the root URL (username.github.io)
+    to the healthcare portfolio.
+
+    WHY: the two portfolios are intentionally isolated from each other. A
+    recruiter should only ever land on the single portfolio they were given
+    a link for, with no navigation to the other. This root page is a neutral
+    entry point that points to the default (healthcare) portfolio.
+
+    TODO FOR LATER AGENTS / YOU:
+      - To change the default portfolio, update the `url` value in the
+        meta-refresh below AND the href in the fallback link.
+    ==========================================================================
+  -->
+  <meta http-equiv="refresh" content="0; url=healthcare/index.html" />
+  <title>Redirecting&hellip;</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+                   Helvetica, Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      color: #1e293b;
+      background: #ffffff;
+    }
+    a { color: #0d9488; }
+  </style>
+</head>
+<body>
+  <!-- Fallback if the browser does not follow the meta-refresh -->
+  <p>Redirecting to the <a href="healthcare/index.html">Healthcare portfolio</a>&hellip;</p>
+</body>
+</html>

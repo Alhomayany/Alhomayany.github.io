@@ -1,0 +1,60 @@
+# ==========================================================================
+# .gitignore — GitHub Pages static portfolio
+# --------------------------------------------------------------------------
+# This project is plain HTML/CSS/JS with no build step, so there is little
+# to ignore. This file mainly excludes editor/OS cruft and anything you
+# might want to keep local but NOT publish to your public portfolio.
+# ==========================================================================
+
+# --------------------------------------------------------------------------
+# Local environment / secrets (keep private, never commit)
+# --------------------------------------------------------------------------
+.env
+.env.*
+*.local
+secrets.*
+config.local.*
+*.pem
+*.key
+
+# --------------------------------------------------------------------------
+# Editor / IDE folders
+# --------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --------------------------------------------------------------------------
+# OS files
+# --------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --------------------------------------------------------------------------
+# Logs & temp files
+# --------------------------------------------------------------------------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.tmp/
+temp/
+
+# --------------------------------------------------------------------------
+# Node (only relevant if a build tool is added later; harmless to keep)
+# --------------------------------------------------------------------------
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# --------------------------------------------------------------------------
+# Portfolio-specific: draft / unpublished content
+# --------------------------------------------------------------------------
+# If you keep private drafts, notes, or local-only portfolio images here,
+# add them below so they never get published. Example:
+# drafts/
+# private/

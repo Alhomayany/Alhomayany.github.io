@@ -1,0 +1,410 @@
+/* ==========================================================================
+   Portfolio Scaffolding — Shared Stylesheet
+   --------------------------------------------------------------------------
+   This file contains ALL styling for the portfolio site:
+     - Healthcare Data Analyst portfolio  (/healthcare/index.html)
+     - Logistics Analyst portfolio        (/logistics/index.html)
+
+   DESIGN PRINCIPLES:
+     - Light, minimalist, clean typography.
+     - Small colorful "ribbon" skill labels (see .skill-tag below).
+     - Accent color per portfolio is switched by a class on <body>:
+         body.theme-healthcare  -> teal/emerald
+         body.theme-logistics   -> steel blue/indigo
+   ========================================================================== */
+
+
+/* ==========================================================================
+   1. Design Tokens (CSS Variables)
+   ========================================================================== */
+:root {
+  /* Neutrals */
+  --color-bg: #ffffff;
+  --color-bg-alt: #f8fafc;
+  --color-surface: #ffffff;
+  --color-text: #1e293b;          /* near-black slate */
+  --color-text-muted: #64748b;    /* muted gray */
+  --color-border: #e2e8f0;        /* light border */
+
+  /* Shared accents (overridden per theme below) */
+  --color-accent: #0d9488;        /* default: teal */
+  --color-accent-soft: #ccfbf1;   /* default: pale teal */
+  --color-accent-dark: #0f766e;   /* default: deeper teal */
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+               Helvetica, Arial, sans-serif, 'Apple Color Emoji',
+               'Segoe UI Emoji';
+
+  /* Layout & effects */
+  --max-width: 1100px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(30, 41, 59, 0.06);
+  --shadow-md: 0 6px 20px rgba(30, 41, 59, 0.08);
+  --transition: 200ms ease;
+}
+
+/* Healthcare theme — applied via <body class="theme-healthcare"> */
+body.theme-healthcare {
+  --color-accent: #0d9488;
+  --color-accent-soft: #ccfbf1;
+  --color-accent-dark: #0f766e;
+}
+
+/* Logistics theme — applied via <body class="theme-logistics"> */
+body.theme-logistics {
+  --color-accent: #2563eb;
+  --color-accent-soft: #dbeafe;
+  --color-accent-dark: #1d4ed8;
+}
+
+
+/* ==========================================================================
+   2. Reset / Base
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;          /* smooth anchor scrolling */
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+a:hover {
+  color: var(--color-accent-dark);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Accessible focus outline */
+:focus-visible {
+  outline: 3px solid var(--color-accent-soft);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+
+/* ==========================================================================
+   3. Shared Site Header & Footer (used on portfolio pages)
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--color-text);
+}
+
+.brand .brand-accent {
+  color: var(--color-accent);
+}
+
+.site-nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+.site-nav a {
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.site-nav a:hover {
+  color: var(--color-accent);
+}
+
+.site-footer {
+  border-top: 1px solid var(--color-border);
+  padding: 32px 0;
+  margin-top: 64px;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+
+/* ==========================================================================
+   4. Buttons & Badges
+   ========================================================================== */
+.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all var(--transition);
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background-color: var(--color-accent);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-accent-dark);
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.btn-secondary:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+
+/* ==========================================================================
+   5. Skill Ribbon — small colorful pill labels
+   --------------------------------------------------------------------------
+   Render as a horizontal ribbon of tiny tags. Add more by copying a
+   <span class="skill-tag"> element. Each tag can carry its own color via
+   the modifier classes below (e.g. .skill-tag--blue).
+   ========================================================================== */
+.skill-ribbon {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.skill-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+/* Colorful modifier palette — pick any by class, or use inline styles */
+.skill-tag--teal   { background-color: #ccfbf1; color: #0f766e; border-color: #99f6e4; }
+.skill-tag--blue   { background-color: #dbeafe; color: #1d4ed8; border-color: #bfdbfe; }
+.skill-tag--indigo { background-color: #e0e7ff; color: #4338ca; border-color: #c7d2fe; }
+.skill-tag--purple { background-color: #ede9fe; color: #6d28d9; border-color: #ddd6fe; }
+.skill-tag--pink   { background-color: #fce7f3; color: #be185d; border-color: #fbcfe8; }
+.skill-tag--red    { background-color: #fee2e2; color: #b91c1c; border-color: #fecaca; }
+.skill-tag--orange { background-color: #ffedd5; color: #c2410c; border-color: #fed7aa; }
+.skill-tag--amber  { background-color: #fef3c7; color: #b45309; border-color: #fde68a; }
+.skill-tag--green  { background-color: #dcfce7; color: #15803d; border-color: #bbf7d0; }
+.skill-tag--cyan   { background-color: #cffafe; color: #0e7490; border-color: #a5f3fc; }
+.skill-tag--slate  { background-color: #f1f5f9; color: #475569; border-color: #e2e8f0; }
+
+
+/* ==========================================================================
+   6. Portfolio Page Layout
+   --------------------------------------------------------------------------
+   Each portfolio page uses: Hero -> About -> Skills -> Projects.
+   Sections are spaced with <section class="section">.
+   ========================================================================== */
+.section {
+  padding: 56px 0;
+}
+
+.section-header {
+  margin-bottom: 28px;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-accent);
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.section-subtitle {
+  color: var(--color-text-muted);
+  max-width: 640px;
+  margin-top: 10px;
+}
+
+/* ---- Hero (top of a portfolio page) ---- */
+.hero {
+  padding: 72px 0 48px;
+  text-align: center;
+}
+
+.hero-avatar {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  background-color: var(--color-bg-alt);
+  border: 2px solid var(--color-border);
+  margin: 0 auto 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+.hero-role {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-accent);
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  color: var(--color-text-muted);
+  max-width: 620px;
+  margin: 16px auto 28px;
+  font-size: 1.05rem;
+}
+
+/* ---- About ---- */
+.about-text {
+  color: var(--color-text);
+}
+
+.about-text p + p {
+  margin-top: 14px;
+}
+
+/* ---- Projects ---- */
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.project-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition),
+              border-color var(--transition);
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-accent);
+}
+
+.project-card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.project-card-desc {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.project-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 16px;
+}
+
+.project-card-link {
+  display: inline-block;
+  margin-top: 16px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+
+/* ==========================================================================
+   7. Responsive Breakpoints
+   ========================================================================== */
+@media (min-width: 768px) {
+  .section {
+    padding: 80px 0;
+  }
+
+  .hero {
+    padding: 96px 0 64px;
+  }
+
+  /* Two-up for project grid on tablet/desktop */
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  /* Three-up for project grid on large screens */
+  .project-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

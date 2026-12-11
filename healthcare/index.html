@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Healthcare Data Analyst portfolio." />
+  <!--
+    ==========================================================================
+    HEALTHCARE DATA ANALYST PORTFOLIO — /healthcare/index.html
+    --------------------------------------------------------------------------
+    Layout: Hero -> About -> Skills (ribbon) -> Projects.
+
+    FILES:
+      - Styles: /css/style.css
+
+    THEME: this page's <body> carries class="theme-healthcare" which switches
+           the accent color to teal/emerald. See /css/style.css section 1.
+
+    NOTE ON PRIVACY: this page is intentionally a self-contained, single
+           portfolio. There are NO links to the logistics portfolio or to any
+           landing page, so a visitor can never navigate to the other portfolio.
+           Keep it that way when you edit — do not add cross-portfolio or
+           "Home"/"Back" navigation links.
+
+    TODO FOR LATER AGENTS / YOU:
+      - Replace every placeholder paragraph with real content.
+      - Replace the example skill tags with your actual tools.
+      - Replace the placeholder project cards with your real projects.
+      - Swap the gray avatar circle for a real profile photo (or remove it).
+    ==========================================================================
+  -->
+  <title>Healthcare Data Analyst Portfolio</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="theme-healthcare">
+
+  <!-- ============================================================
+       SITE HEADER / NAVIGATION
+       TODO: update nav links, add social links, or rename the brand.
+       ============================================================ -->
+  <header class="site-header">
+    <div class="container">
+      <!-- Brand is a non-link <span> on purpose: no "Home"/"Back" route here. -->
+      <span class="brand">
+        <!-- TODO: replace with your name (or short brand) -->
+        Your Name <span class="brand-accent">/ Healthcare</span>
+      </span>
+      <nav class="site-nav" aria-label="Primary">
+        <!-- In-page anchors scroll to the matching sections below -->
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+         TODO: replace name, role, subtitle, and avatar.
+         ============================================================ -->
+    <section class="hero">
+      <div class="container">
+
+        <!-- TODO: replace with your profile photo, or remove this div -->
+        <div class="hero-avatar" aria-label="Profile photo placeholder">[Photo]</div>
+
+        <!-- TODO: your role / title -->
+        <p class="hero-role">Healthcare Data Analyst</p>
+
+        <!-- TODO: your name -->
+        <h1 class="hero-title">Your Name</h1>
+
+        <!-- TODO: one or two sentences summarizing your focus -->
+        <p class="hero-subtitle">
+          Placeholder: describe your healthcare analytics focus (e.g. clinical
+          data, patient outcomes, operational efficiency, BI dashboards).
+        </p>
+
+        <!-- TODO: add a call-to-action button, e.g. "View Projects" or "Contact Me" -->
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+         TODO: replace the placeholder paragraphs with a short bio.
+         ============================================================ -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">About</span>
+          <h2 class="section-title">Who I am</h2>
+        </div>
+        <div class="about-text">
+          <!-- TODO: write 2-3 short paragraphs about yourself -->
+          <p>
+            Placeholder paragraph 1: introduce yourself, your background, and
+            your experience in healthcare data analytics.
+          </p>
+          <p>
+            Placeholder paragraph 2: highlight the types of problems you solve
+            and the value you bring to healthcare organizations.
+          </p>
+          <p>
+            Placeholder paragraph 3 (optional): any certifications, specialties,
+            or personal details you want to share.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS (RIBBON)
+         ------------------------------------------------------------------
+         Replace the example tags below with your real tools. Keep them small
+         and colorful. To add a tag, copy a <span class="skill-tag ..."> line
+         and choose any color class from /css/style.css section 5, or add an
+         inline style like style="background:#e0f2fe;color:#0369a1".
+         ============================================================ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Skills</span>
+          <h2 class="section-title">Tools &amp; Technologies</h2>
+        </div>
+
+        <div class="skill-ribbon">
+          <!-- TODO: replace these example tags with your actual skills -->
+          <span class="skill-tag skill-tag--teal">SQL</span>
+          <span class="skill-tag skill-tag--blue">Power BI</span>
+          <span class="skill-tag skill-tag--indigo">Python</span>
+          <span class="skill-tag skill-tag--purple">Tableau</span>
+          <span class="skill-tag skill-tag--green">Excel</span>
+          <span class="skill-tag skill-tag--cyan">R</span>
+          <span class="skill-tag skill-tag--orange">HIPAA</span>
+          <span class="skill-tag skill-tag--amber">Statistics</span>
+          <span class="skill-tag skill-tag--pink">Data Cleaning</span>
+          <!-- Add more <span class="skill-tag ..."> elements here as needed -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS
+         ------------------------------------------------------------------
+         Each project is one .project-card inside .project-grid. To add a
+         project, copy a full .project-card block and edit its contents.
+         The link can point to a repo, live demo, or a case-study page.
+         ============================================================ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Projects</span>
+          <h2 class="section-title">Selected Work</h2>
+        </div>
+
+        <div class="project-grid">
+
+          <!-- Project card 1 -->
+          <article class="project-card">
+            <!-- TODO: project title -->
+            <h3 class="project-card-title">Project Title 1</h3>
+            <!-- TODO: short project description -->
+            <p class="project-card-desc">
+              Placeholder: one or two sentences describing this project, the
+              problem it solves, and the result.
+            </p>
+            <!-- TODO: replace with the tools/tech used (reuse skill-tag classes) -->
+            <div class="project-card-tags">
+              <span class="skill-tag skill-tag--teal">SQL</span>
+              <span class="skill-tag skill-tag--blue">Power BI</span>
+            </div>
+            <!-- TODO: set href to the project link (repo / demo / case study) -->
+            <a class="project-card-link" href="#">Learn more &rarr;</a>
+          </article>
+
+          <!-- Project card 2 -->
+          <article class="project-card">
+            <!-- TODO: project title -->
+            <h3 class="project-card-title">Project Title 2</h3>
+            <!-- TODO: short project description -->
+            <p class="project-card-desc">
+              Placeholder: one or two sentences describing this project, the
+              problem it solves, and the result.
+            </p>
+            <div class="project-card-tags">
+              <span class="skill-tag skill-tag--indigo">Python</span>
+              <span class="skill-tag skill-tag--purple">Tableau</span>
+            </div>
+            <a class="project-card-link" href="#">Learn more &rarr;</a>
+          </article>
+
+          <!-- Project card 3 -->
+          <article class="project-card">
+            <!-- TODO: project title -->
+            <h3 class="project-card-title">Project Title 3</h3>
+            <!-- TODO: short project description -->
+            <p class="project-card-desc">
+              Placeholder: one or two sentences describing this project, the
+              problem it solves, and the result.
+            </p>
+            <div class="project-card-tags">
+              <span class="skill-tag skill-tag--green">Excel</span>
+              <span class="skill-tag skill-tag--amber">Statistics</span>
+            </div>
+            <a class="project-card-link" href="#">Learn more &rarr;</a>
+          </article>
+
+          <!--
+            TODO: add more project cards by copying a .project-card block above.
+          -->
+
+        </div><!-- /.project-grid -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       TODO: add contact info / social links.
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- TODO: replace with your name, year, and contact links -->
+      <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+      <!-- TODO: uncomment & fill in your links
+      <p style="margin-top: 8px;">
+        <a href="mailto:you@example.com">Email</a> &middot;
+        <a href="https://www.linkedin.com/in/your-handle">LinkedIn</a> &middot;
+        <a href="https://github.com/your-handle">GitHub</a>
+      </p>
+      -->
+    </div>
+  </footer>
+
+  <!-- Inline script: keeps the footer year current automatically -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
